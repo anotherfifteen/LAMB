@@ -1,2 +1,2 @@
 # LAMB
-affordable brain computer interface and neural modeling research 
+affordable neuromorphic computing
